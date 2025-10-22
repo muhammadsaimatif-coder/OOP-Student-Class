@@ -1,0 +1,44 @@
+#include <iostream>
+#include "Student.h"
+using namespace std;
+// Default constructor
+Student::Student() {
+    name = "Not Set";
+    age = 0;
+    rollNo = 0;
+    gpa = 0.0;
+    cout << "Default constructor called\n";
+}
+// Parameterized constructor
+Student::Student(string n, int a, int r, float g) {
+    name = n;
+    age = a;
+    rollNo = r;
+    gpa = g;
+    cout << "Parameterized constructor called\n";
+}
+// Destructor
+Student::~Student() {
+    cout << "Destructor called for " << name << endl;
+}
+// Single setter function
+void Student::setData(string n, int a, int r, float g) {
+    name = n;
+    age = a;
+    rollNo = r;
+    gpa = g;
+}
+// Display function
+void Student::displayData() {
+    cout << "\nName: " << name << endl;
+    cout << "Age: " << age << endl;
+    cout << "Roll No: " << rollNo << endl;
+    cout << "GPA: " << gpa << endl;
+}
+// Grade calculation
+void Student::calculateGrade() {
+    if (gpa >= 3.5) cout << "Grade: A\n";
+    else if (gpa >= 3.0) cout << "Grade: B\n";
+    else if (gpa >= 2.0) cout << "Grade: C\n";
+    else cout << "Grade: F\n";
+}

@@ -1,0 +1,21 @@
+#include <iostream>
+#include "Student.h"
+using namespace std;
+int main() {
+    // 1. Default constructor + setData
+    Student s1;
+    s1.setData("Ali", 19, 101, 3.6);
+    s1.displayData();
+    s1.calculateGrade();
+    // 2. Parameterized constructor
+    Student s2("Sara", 20, 102, 2.8);
+    s2.displayData();
+    s2.calculateGrade();
+    // 3. Another object using setData
+    Student s3;
+    s3.setData("Bilal", 21, 103, 1.9);
+    s3.displayData();
+    s3.calculateGrade();
+
+    return 0;
+}

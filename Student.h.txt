@@ -1,0 +1,22 @@
+#pragma once
+#include <string>
+using namespace std;
+class Student {
+private:
+    string name;
+    int age;
+    int rollNo;
+    float gpa;
+
+public:
+    // Constructors
+    Student();
+    Student(string n, int a, int r, float g);
+    // Destructor
+    ~Student();
+    // One Setter
+    void setData(string n, int a, int r, float g);
+    // Display and grade
+    void displayData();
+    void calculateGrade();
+};
